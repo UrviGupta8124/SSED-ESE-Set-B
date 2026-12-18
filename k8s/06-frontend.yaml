@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: urvigupta163/food-frontend:1.0.0
+          image: urvigupta8124/frontend:1.0.0
           ports:
             - containerPort: 80
           resources:
